@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SFM AI - Powered by Grok</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h2>SFM AI</h2>
+            <button id="newChat">+ New Chat</button>
+        </div>
+        <div class="chat-history">
+            <!-- Chat list here -->
+        </div>
+        <div class="sidebar-footer">
+            <select id="modelSelect">
+                <option>grok-4-1-fast-reasoning</option>
+                <option>Grok Imagine</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="main-chat">
+        <div class="chat-messages" id="messages">
+            <div class="message bot-message">হ্যালো বন্ধু! 🚀 আমি SFM AI, Grok-এর মতো truthful এবং witty। কী জানতে চাও?</div>
+        </div>
+        <div class="chat-input-bar">
+            <textarea id="userInput" placeholder="Ask anything..."></textarea>
+            <button id="sendBtn">Send</button>
+        </div>
+    </div>
+
+    <button class="menu-toggle">☰</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
